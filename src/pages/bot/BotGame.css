@@ -1,0 +1,119 @@
+.bot-game-root {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(260px, 1fr);
+  gap: 16px;
+  height: 100%;
+}
+
+.bot-game-left {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bot-game-right {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: rgba(9, 12, 20, 0.9);
+  border-radius: 8px;
+  padding: 12px;
+  border: 1px solid #232a3b;
+}
+
+.bot-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #22293a;
+}
+
+.bot-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #3fa652, #1f7d3a);
+}
+
+.bot-name {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.bot-rating {
+  font-size: 12px;
+  color: #9aa2b6;
+}
+
+.bot-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.bot-panel-section h3 {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #8c93a7;
+  margin-bottom: 6px;
+}
+
+.moves-list {
+  background: #0b101a;
+  border-radius: 6px;
+  padding: 8px;
+  min-height: 120px;
+  font-size: 13px;
+  color: #c3cbdd;
+}
+
+.bot-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.bot-buttons button {
+  padding: 6px 10px;
+  font-size: 13px;
+  border-radius: 4px;
+  border: 1px solid #2b3347;
+  background: #151a24;
+  color: #d8dded;
+  cursor: pointer;
+}
+
+.bot-buttons button:hover {
+  background: #222a3a;
+}
+
+.bot-buttons button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.move-list {
+  padding-left: 18px;
+  color: #e9edf5;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.move-table {
+  width: 100%;
+  color: #e7ebf3;
+  font-size: 15px;
+  border-collapse: collapse;
+}
+
+.move-table td {
+  padding: 4px 6px;
+}
+
+.move-number {
+  width: 32px;
+  opacity: 0.6;
+}

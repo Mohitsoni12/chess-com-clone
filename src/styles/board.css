@@ -1,0 +1,118 @@
+/* --- Board Wrapper (centers the board) --- */
+.board-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* --- Chessboard Grid (8×8) --- */
+.chess-board {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: repeat(8, 1fr);
+
+  /* Responsive square size */
+  width: min(70vmin, 520px);
+  height: min(70vmin, 520px);
+
+  border: 4px solid #222;
+  border-radius: 6px;
+
+  background: #000;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.6);
+  overflow: hidden;
+}
+
+/* --- Square Styling --- */
+.chess-square {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* Chess.com-style colors */
+.chess-square.light {
+  background: #f0d9b5;
+}
+
+.chess-square.dark {
+  background: #b58863;
+}
+
+/* --- Coordinate Labels (optional) --- */
+.square-label {
+  position: absolute;
+  font-size: 11px;
+  font-weight: 500;
+  color: rgba(0, 0, 0, 0.7);
+  user-select: none;
+}
+
+.square-label.rank {
+  top: 3px;
+  left: 4px;
+}
+
+.square-label.file {
+  bottom: 3px;
+  right: 4px;
+}
+
+/* --- Piece Styling --- */
+.piece {
+  position: absolute;
+  width: 90%;
+  height: 90%;
+  top: 5%;
+  left: 5%;
+  pointer-events: none;
+
+  /* smooth animations */
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+/* --- Selected Square --- */
+.chess-square.selected {
+  outline: 3px solid rgba(0, 255, 0, 0.8);
+  outline-offset: -3px;
+}
+
+/* --- Valid Move Highlight --- */
+.chess-square.highlight::after {
+  content: "";
+  position: absolute;
+  width: 26%;
+  height: 26%;
+  border-radius: 50%;
+  background: rgba(0, 255, 107, 0.55);
+  top: 37%;
+  left: 37%;
+}
+
+/* --- Capture Highlight (red dot) --- */
+.chess-square.capture::after {
+  content: "";
+  position: absolute;
+  width: 90%;
+  height: 90%;
+  border-radius: 50%;
+  background: rgba(255, 0, 0, 0.35);
+  top: 5%;
+  left: 5%;
+}
+
+/* --- Hover effect (optional) --- */
+.chess-square:hover {
+  filter: brightness(1.08);
+  cursor: pointer;
+}
+/*---turn indiactor [ white/black to move] ----*/
+.turn-indicator {
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #e4ebff;
+  text-align: center;
+}
